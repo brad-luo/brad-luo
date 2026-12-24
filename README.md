@@ -19,17 +19,16 @@ across full-stack, cloud and AI, and a Master's in Artificial Intelligence (High
 - **AI agents at [CSL](https://www.csl.com)** in the R&D Enabling Technology team (previously Research Digital Innovation)
 - **Agentic engineering**: context engineering, spec engineering, MCP, Claude Code skills and multi-agent workflows
 - **GenAI side projects** built on Gemini, Next.js and Google Cloud
-- **A self-hosted DevOps stack** running on Google Kubernetes Engine
 
 ### 🚀 Featured projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Brad's Comic Creator](https://brad-comic-creator.vercel.app) | Turn a simple prompt into an AI-generated comic series | Next.js, Gemini 2.5 Flash, Firebase, GCS |
+| [Brad's Comic Creator](https://brad-comic-creator.vercel.app) | Turn a simple prompt into an AI-generated comic series | React, Vite, Gemini, Firebase, GCS |
 | [GCP Images Gen Explorer](https://gcp-storage-claude.vercel.app/) | Upload, prompt and generate images in one dashboard | Next.js, Google Cloud Storage |
-| [Web Tools](https://github.com/brad-luo/web-tools) | A collection of dev tools (JSON, Base64, Markdown, Calendar, AI Chat) with auth and permissions | Next.js 14, TypeScript, NextAuth, Tailwind |
+| [Web Tools](https://github.com/brad-luo/web-tools) · [demo](https://bradluo.com) | A collection of dev tools (JSON, Base64, Markdown, Calendar, AI Chat) with auth and permissions | Next.js 14, TypeScript, NextAuth, Tailwind |
 | [Multi-tenancy on AWS](https://github.com/brad-luo/multi-tenancy-aws) · [demo](https://multitenancy.bradluo.com) | A showcase of multi-tenant SaaS design on AWS | Next.js 15, DynamoDB, S3, shadcn/ui |
-| Self-hosted DevOps on GKE | Production-style [n8n](http://n8n.bradluo.com), [Jenkins](http://jenkins.bradluo.com), [Grafana](http://monitoring.bradluo.com) and [K8s Dashboard](https://k8s-dashboard.bradluo.com) | Kubernetes, GKE |
+| Self-hosted DevOps on GKE | Production-style n8n, Jenkins, Grafana and K8s Dashboard (demos are offline) | Kubernetes, GKE |
 | [Laser Puppy Defense](https://bradluo.com/games/laser-puppy/index.html) | A webcam face-tracking game: use eye lasers to protect puppies 🐶 | Web, webcam face tracking |
 
 More on [bradluo.com](https://bradluo.com) and in my [resume](https://resume.bradluo.com).

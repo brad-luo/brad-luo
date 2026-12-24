@@ -26,7 +26,7 @@ across full-stack, cloud and AI, and a Master's in Artificial Intelligence (High
 |---|---|---|
 | [Brad's Comic Creator](https://brad-comic-creator.vercel.app) | Turn a simple prompt into an AI-generated comic series | React, Vite, Gemini, Firebase, GCS |
 | [GCP Images Gen Explorer](https://gcp-storage-claude.vercel.app/) | Upload, prompt and generate images in one dashboard | Next.js, Google Cloud Storage |
-| [Web Tools](https://github.com/brad-luo/web-tools) · [demo](https://bradluo.com) | A collection of dev tools (JSON, Base64, Markdown, Calendar, AI Chat) with auth and permissions | Next.js 14, TypeScript, NextAuth, Tailwind |
+| [Web Tools](https://github.com/brad-luo/web-tools) · [demo](https://bradluo.com) | A collection of dev tools (JSON, Base64, Markdown, Calendar, AI Chat) with auth and permissions | Next.js 16, TypeScript, NextAuth, Tailwind |
 | [Multi-tenancy on AWS](https://github.com/brad-luo/multi-tenancy-aws) · [demo](https://multitenancy.bradluo.com) | A showcase of multi-tenant SaaS design on AWS | Next.js 15, DynamoDB, S3, shadcn/ui |
 | Self-hosted DevOps on GKE | Production-style n8n, Jenkins, Grafana and K8s Dashboard (demos are offline) | Kubernetes, GKE |
 | [Laser Puppy Defense](https://bradluo.com/games/laser-puppy/index.html) | A webcam face-tracking game: use eye lasers to protect puppies 🐶 | Web, webcam face tracking |
